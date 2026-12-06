@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV & Portofolio - Lipper</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: var(--light); color: var(--dark); line-height: 1.6; }
+        .container { max-width: 800px; margin: 40px auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        
+        /* Header */
+        header { border-bottom: 2px solid #e2e8f0; padding-bottom: 20px; margin-bottom: 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+        h1 { font-size: 2.2rem; color: var(--dark); }
+        .tagline { color: var(--primary); font-weight: 600; font-size: 1.1rem; }
+        .contact-info { text-align: right; font-size: 0.9rem; color: var(--gray); }
+        
+        /* Sections */
+        section { margin-bottom: 30px; }
+        h2 { font-size: 1.3rem; color: var(--primary); border-left: 4px solid var(--primary); padding-left: 10px; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px; }
+        
+        /* Experience & Education */
+        .item { margin-bottom: 20px; }
+        .item-header { display: flex; justify-content: space-between; font-weight: bold; }
+        .item-sub { color: var(--gray); font-size: 0.9rem; margin-bottom: 5px; }
+        
+        /* Skills */
+        .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+        .skill-tag { background: #eff6ff; color: var(--primary); padding: 6px 14px; border-radius: 20px; font-size: 0.9rem; font-weight: 500; }
+
+        /* Button */
+        .btn-print { background: var(--primary); color: #fff; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; margin-top: 10px; }
+        .btn-print:hover { background: #1d4ed8; }
+
+        @media print {
+            .btn-print { display: none; }
+            .container { box-shadow: none; margin: 0; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div>
+            <h1>Nama Lengkap Anda</h1>
+            <p class="tagline">Profesi / Spesialisasi (Contoh: Web Developer)</p>
+        </div>
+        <div class="contact-info">
+            <p>Bogor, Indonesia</p>
+            <p>email@anda.com | +62 812-3456-7890</p>
+            <p>https://linkedin.com</p>
+        </div>
+    </header>
+
+    <section>
+        <h2>Tentang Saya</h2>
+        <p>Profesional yang berdedikasi dengan pengalaman dalam mengembangkan solusi digital yang efektif. Fokus pada hasil, kerja sama tim, dan pembelajaran berkelanjutan.</p>
+    </section>
+
+    <section>
+        <h2>Pengalaman Kerja</h2>
+        <div class="item">
+            <div class="item-header">
+                <span>Posisi Pekerjaan</span>
+                <span>2024 - Sekarang</span>
+            </div>
+            <div class="item-sub">Nama Perusahaan, Kota</div>
+            <p>Menjelaskan pencapaian utama dan tanggung jawab harian Anda secara singkat dan terukur.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Pendidikan</h2>
+        <div class="item">
+            <div class="item-header">
+                <span>Gelar / Jurusan</span>
+                <span>2020 - 2024</span>
+            </div>
+            <div class="item-sub">Nama Universitas / Institusi</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Keahlian</h2>
+        <div class="skills">
+            <span class="skill-tag">HTML & CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Desain UI/UX</span>
+            <span class="skill-tag">Manajemen Proyek</span>
+        </div>
+    </section>
+
+    <button class="btn-print" onclick="window.print()">Cetak / Simpan sebagai PDF</button>
+</div>
+
+</body>
+</html>
